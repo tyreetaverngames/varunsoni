@@ -52,6 +52,8 @@
   .pic{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--tone);isolation:isolate}
   .pic.square{aspect-ratio:1}
   .pic.tall{aspect-ratio:4/5}
+  .pic.book{aspect-ratio:24/35}
+  .pic.book img{transform:scale(1.15)} /* trims the white border around the cover file */
   .pic img{filter:grayscale(1) brightness(1.12);mix-blend-mode:multiply}
   .pic::after{content:"";position:absolute;inset:0;background:var(--ink);mix-blend-mode:screen;pointer-events:none}
 
@@ -214,7 +216,7 @@
   <section class="part" id="book">
     <h2>Natural Mystics</h2>
     <div class="three">
-      <div class="pic tall"><img src="https://figueroapress.com/wp-content/uploads/2014/10/Natural_Mystics.jpg" alt="Natural Mystics, book cover" loading="lazy" onerror="this.remove()"></div>
+      <div class="pic book"><img src="https://figueroapress.com/wp-content/uploads/2014/10/Natural_Mystics.jpg" alt="Natural Mystics, book cover" loading="lazy" onerror="this.remove()"></div>
       <div class="intro">
         <p>The Prophetic Lives of Bob Marley &amp; Nusrat Fateh Ali Khan</p>
         <p class="soft">A study of two musicians who became something close to prophets, and how popular music can carry the weight of the sacred.</p>
